@@ -1,41 +1,29 @@
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/KevinPatel04/KevinPatel04/master/Hi.gif" width="30px">, I am Jun Park </h1>
+## 👋 Hi, I'm Jun
 
-<p align="center" width="150px"> Hi, I am Jun Park, a current 3rd year student at Queen's University studying Computing.  
-</p>
+I work where software, data and business meet. Most recently I was a Technical Sales Specialist (Solution Engineer) at IBM, and before that I worked in technical and development roles at GSK and Mackenzie Investments.
 
-## 📚 Tech Articles
+## 🚀 Expertise
 
-You can find all of my posted articles in my blog 📝 [**@sejunsp.park**](https://medium.com/@sejunsp.park). 
+**AI and automation.** At IBM, I built an AI agent on watsonx Orchestrate that reviews sales estimates against scope-of-work guidelines and recommends changes, cutting review time in half. At GSK, I automated compliance workflows, saving legal and compliance teams more than 120 hours a year.
 
-### 🛠 &nbsp;Tech Stack
+**Data and software.** At Mackenzie Investments, I built Python automations for foreign exchange hedging workflows and used SQL and Flask to process more than 100,000 financial records. At GSK, I used Databricks, SQL and Power BI to map health data across 338 districts.
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=for-the-badge&logo=javascript&logoColor=white)&nbsp;
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)
-![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
+**Working with clients.** I've demoed enterprise AI tools to senior engineering and IT leaders, and run discovery workshops as an IBM pro bono consultant for a youth homelessness charity. I also co-chaired the 100+ member Queen's Data Analytics Association.
 
-### :link: &nbsp;Connect with me
+## 💻 Tech Stack
 
-<p align="center">
-<a href="https://www.linkedin.com/in/sejunnpark/"><img src="https://img.shields.io/badge/-Sejun Park%20-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:jun.park@queensu.ca"><img src="https://img.shields.io/badge/-jun.park@queensu.ca-D14836?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-B45309?style=for-the-badge&logo=openjdk&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-20232A?style=for-the-badge&logo=flask&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-C92A1C?style=for-the-badge&logo=databricks&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-8A6D00?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEwIDEyYTEgMSAwIDAgMSAxIDF2MTFINGExIDEgMCAwIDEtMS0xVjEzYTEgMSAwIDAgMSAxLTFoNlptLTItLjVWN2ExIDEgMCAwIDEgMS0xaDZhMSAxIDAgMCAxIDEgMXYxN2gtNC41VjEzYTEuNSAxLjUgMCAwIDAtMS41LTEuNUg4Wm01LTZWMWExIDEgMCAwIDEgMS0xaDZhMSAxIDAgMCAxIDEgMXYyMmExIDEgMCAwIDEtMSAxaC0zLjVWN0ExLjUgMS41IDAgMCAwIDE1IDUuNWgtMloiLz48L3N2Zz4%3D)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0ibTIwLjA3OSA3LjIzNSAzLjY2NiA0LjA5N2MuMzQuMzguMzQuOTU2IDAgMS4zMzZsLTcuNjMgOC41MjhjLS4xOS4yMTMtLjQ2Mi4zMzQtLjc0OC4zMzRINy4yODlsMTIuNzktMTQuMjk1Wk02Ljc4OSAyMS41M0gxLjAwNWMtLjg2NyAwLTEuMzI2LTEuMDI1LS43NDgtMS42NzFMMTUuNzQ4IDIuNTQ1Yy4xMzkuMDU3LjI2NS4xNDUuMzY3LjI1OWwzLjYzMSA0LjA1OGEuNDc4LjQ3OCAwIDAgMC0uMDM5LjAzOUw2LjkxNiAyMS4xOTdhLjQ5Ny40OTcgMCAwIDAtLjEyNy4zMzNabTguMzU2LTE5LjA2LTguMTkyIDkuMTU1TC4yNTcgNC4xNDFjLS41NzgtLjY0Ni0uMTE5LTEuNjcxLjc0OC0xLjY3MWgxNC4xNFoiLz48L3N2Zz4%3D)
+![Git](https://img.shields.io/badge/Git-C73E22?style=for-the-badge&logo=git&logoColor=white)
 
+## 🌐 Connect
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/sejunnpark/)
+[![Medium](https://img.shields.io/badge/Medium-20232A?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@sejunsp.park)
+[![Email](https://img.shields.io/badge/Email-A93226?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgNGgyMGwtMTAgOHpNMSA2djE0aDIyVjZsLTExIDl6Ii8%2BPC9zdmc%2B)](mailto:jun.park@queensu.ca)
